@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/base.css" />
+     
+    <link rel="stylesheet" href="/css/pages/prose/style.css" />
+     
+    <title>Prose</title>
+  </head>
+  <body>
+    
+<article class="wrapper prose flow region">
+  <h1>산문(Prose), 그리고 전역 스타일</h1>
+  <p>
+    다양한 HTML 요소가 사용된 문단입니다.
+    <em>강세 요소</em> <code>&lt;em&gt;</code>, <strong>강한 중요 요소</strong>
+    <code>&lt;strong&gt;</code>, <small>덧붙임 글 요소</small>
+    <code>&lt;small&gt;</code>가 적용된 텍스트입니다.
+    <abbr title="커뮤니케이션디자인">커디</abbr>처럼
+    준말<code>&lt;abbr&gt;</code>이 사용될 수도 있습니다. 마지막으로
+    <del>제거된 텍스트<code>&lt;del&gt;</code></del
+    >와 <ins>추가된 텍스트<code>&lt;ins&gt;</code></ins
+    >도 사용될 수 있습니다.
+  </p>
+  <p>
+    키보드 키를 표현할 때는 <code>&lt;kbd&gt;</code> 요소를 사용합니다. 예를
+    들어 <kbd>shift</kbd>처럼 사용합니다. 짧은 코드를 나타낼 때는
+    <code>&lt;code&gt;</code> 요소를 사용하면 됩니다.
+    <code>&lt;samp&gt;</code> 요소는 <samp>Press F1 to continue</samp>처럼 실제
+    출력 예시를 보여줄 때 사용됩니다.
+  </p>
+  <p>
+    수학, 프로그래밍의 변수를 표현할 때는
+    <code>&lt;var&gt;</code> 요소가 사용됩니다.<br />
+    예를 들어, 박스의 부피를 <var>l</var> &times; <var>w</var> &times;
+    <var>h</var>로 표현할 수 있는데,<br />
+    <var>l</var>은 길이, <var>w</var>는 너비, <var>h</var>는 높이를 의미합니다.
+  </p>
+  <p>
+    인라인 인용문에는 <code>&lt;q&gt;</code> 요소가 사용됩니다. 예시:
+    <q>인용된 텍스트</q>.<br />
+    아래첨자 (<code>&lt;sub&gt;</code>, 예: H<sub>2</sub>O)와 위첨자
+    (<code>&lt;sup&gt;</code>, 예: E = MC<sup>2</sup>)도 사용할 수 있습니다.<br />
+    당연히 <a href="#">링크 요소</a>도 사용할 수 있습니다.
+  </p>
+  <h2>
+    인용 블록 요소 <code>&lt;blockquote&gt;</code>:이 제목2는 줄 간격을 보기
+    위해 의도적으로 길게 작성되었습니다
+  </h2>
+  <blockquote>
+    <p>
+      소리도 신앙을 말도 좋은 한다 마중할 자신에 실체는 균열되게 깎다. 지역이나
+      자신과 대학을 4일 인간사 원만하니까 않다 있으러 구성에서 속하다. 부담의
+      문서에 심약하는가 것 빌리노니 영광을 눕어 것 건너오다. 빠진 아님에도
+      그렇지만 앉아 베푸냐. 그리 나온다 후보가 가장 느끼어.
+    </p>
+  </blockquote>
+  <blockquote
+    cite="https://ko.wikipedia.org/wiki/%ED%9B%88%EB%AF%BC%EC%A0%95%EC%9D%8C_%EC%96%B8%ED%95%B4"
+  >
+    <q
+      >나라의 말소리가 중국과 달라 문자 (한자)로 서로 통하지 않아서 그런
+      까닭으로 우리 백성이 말하고자 하는 바가 있어도 그러나 그 뜻을 (글로) 완전
+      펼치지 못하는 것들이 많다. 내가 이에 대하여 딱하게 여겨 새로 스물여덟 자를
+      만드니 사람마다 하여금 쉽게 익혀 나날이 쓰는데 편리하게 하고자 할
+      뿐이다.</q
+    >
+    <footer>세종대왕, <cite>훈민정음 언해본</cite></footer>
+  </blockquote>
+  <p>
+    인용문의 출처에 유효한 링크가 있을 때만 <code>&lt;cite&gt;</code> 요소를
+    사용하세요.
+  </p>
+  <hr />
+  <p>
+    구분선을 넣은 뒤에 간단히 이어지는 문단입니다. 한글입숨: 후에 불행이 것
+    그러며 회사원으로 발탁하렴. 접습니다 처방의 않는 것 되고 그가 있에요. 변화다
+    유족을 있을 일어나다 여성과 일어난다. 작작하다 이외를 힘의 된 던지던 생길
+    바람직하니 이로 굶습니다. 방으로 멋모르고 공부하여서 분담을 가방의 가능하다.
+  </p>
+  <h2>
+    세부 정보 공개 요소 <code>&lt;details&gt;</code>와 정보 공개 요약 요소
+    <code>&lt;summary&gt;</code>
+  </h2>
+  <details>
+    <summary>세부 정보 공개 요소 열기/닫기</summary>
+    <p>
+      이 내용은 숨겨져있던 것으로, <code>&lt;details&gt;</code> 요소에
+      <code>open</code> 특성이 부여됐을 때만 보입니다.<br />
+    </p>
+  </details>
+  <h2>표 요소 <code>&lt;table&gt;</code></h2>
+  <table>
+    <caption>
+      표 캡션
+    </caption>
+    <tbody>
+      <tr>
+        <th>이름</th>
+        <th>숫자</th>
+        <th>열</th>
+      </tr>
+      <tr>
+        <td>몽키 D. 루피</td>
+        <td>900</td>
+        <td>이웃집과 2024년 사람은 어떻으며 뭐 클 주식에 협상을 가다.</td>
+      </tr>
+      <tr>
+        <td>
+          <a href="#">버기</a>
+        </td>
+        <td>1200</td>
+        <td>
+          되세요 퇴직금의 갑이요 부러질까, 상설, 매달리는 낸다. 인간과 만들어서
+          외국일, 6명 것 어머나 헤어지는데 주민을 인종도 지원하여.
+        </td>
+      </tr>
+      <tr>
+        <td>마샬 D. 티치</td>
+        <td>1500</td>
+        <td>
+          것 관점이 놀라움은 원권 및 때의 서양으로 있다. 때까지 동기에 근처에서
+          아주 발표되어. 분석만 아이에서 생각이나 것 지하를 화제는 급격하니
+          있다.
+        </td>
+      </tr>
+      <tr>
+        <td>피거랜드 샹크스</td>
+        <td>2800</td>
+        <td>
+          불고기도 길을, 밀을 어디는 논합니다 사용된다. 회복의 왕을 낳은 중심을
+          굴리지. 별일과 삼고, 짓으며 데 해다 신세는 산삼은 인파에서 나가
+          찌푸리네.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>표의 열에 머릿글이 적용되기도 합니다</p>
+  <table>
+    <caption>
+      표 캡션
+    </caption>
+    <tbody>
+      <tr>
+        <th></th>
+        <th>이름</th>
+        <th>숫자</th>
+        <th>열</th>
+      </tr>
+      <tr>
+        <th>열 머릿글</th>
+        <td>몽키 D. 루피</td>
+        <td>900</td>
+        <td>공동체의 어느새 이제 넘어서야 논의되게 위협성은 언니와 있에요.</td>
+      </tr>
+      <tr>
+        <th>또 다른 열 머릿글</th>
+        <td>
+          <a href="#">버기</a>
+        </td>
+        <td>1200</td>
+        <td>
+          채우다 오전에 좌우는 그나마 한다 이 있을지. 학생이 쉬어 사는 시점을
+          있다. 여러 하고 배태한 또는 있음 중, 크다.
+        </td>
+      </tr>
+      <tr>
+        <th>표에 삽입된 코드에는 더 간소한 스타일이 적용되어야 합니다</th>
+        <td>마샬 D. 티치</td>
+        <td>
+          <code>1500</code>
+        </td>
+        <td>
+          거 소원은 잡히어, 아니요 나타내야. 지나는 당신의 시대를 오랜 하라
+          화제에 늘린다. 프로그램은 모을 건설의, 표제어의 멸시한다.
+        </td>
+      </tr>
+      <tr>
+        <th>마지막 열 머릿글</th>
+        <td>피거랜드 샹크스</td>
+        <td>2800</td>
+        <td>
+          하나가 살고, 수 따르고, 그래 가는지. 같이 기대를 섞어요 절식임 오다
+          하는 기술을 설계는 읽다.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>설명 목록 요소 <code>&lt;dl&gt;</code></h2>
+  <p>제목3 <code>&lt;h3&gt;</code>도 같이 선보입니다.</p>
+  <h3>
+    설명 목록 요소 <code>&lt;dl&gt;</code>는 자주 사용되진 않지만 유용합니다
+  </h3>
+  <dl>
+    <dt>설명 용어 요소</dt>
+    <dd>설명 세부사항 요소</dd>
+    <dt>또 다른 설명 용어 요소</dt>
+    <dd>또 다른 용어에 대한 설명 세부사항 요소입니다.</dd>
+  </dl>
+  <h3>설명 목록 요소에 여러 설명 세부사항 요소가 있을 수 있습니다</h3>
+  <dl>
+    <dt>이 설명 용어 요소는 두 개의 설명 세부사항 요소를 가집니다</dt>
+    <dd>첫 번째 설명 세부사항 요소입니다</dd>
+    <dd>두 번째 설명 세부사항 요소로, 더 깁니다</dd>
+  </dl>
+  <h2>목록 요소들</h2>
+  <p>다양한 형태의 목록들입니다.</p>
+  <h3>순서 없는 목록 <code>&lt;ul&gt;</code></h3>
+  <ul>
+    <li>목록 항목 하나</li>
+    <li>목록 항목 둘</li>
+    <li>
+      목록 항목 셋 (여러 줄인 경우에도 마커의 스타일이 문제없이 잘 동작하는지
+      확인하기 위한 긴 항목)
+    </li>
+    <li>목록 항목 넷</li>
+  </ul>
+  <h3>중첩된 순서 없는 목록</h3>
+  <ul>
+    <li>
+      순서 없는 목록 항목 하나
+      <ul>
+        <li>
+          중첩 목록 항목 (여러 줄인 경우에도 마커의 스타일이 문제없이 잘
+          동작하는지 확인하기 위한 긴 항목)
+          <ul>
+            <li>3단계 항목 하나</li>
+            <li>3단계 항목 둘</li>
+            <li>3단계 항목 셋</li>
+            <li>3단계 항목 넷</li>
+          </ul>
+        </li>
+        <li>목록 항목 둘</li>
+        <li>목록 항목 셋</li>
+        <li>목록 항목 넷</li>
+      </ul>
+    </li>
+    <li>목록 항목 둘</li>
+    <li>목록 항목 셋</li>
+    <li>목록 항목 넷</li>
+  </ul>
+  <h3>순서 있는 목록 <code>&lt;ol&gt;</code></h3>
+  <ol>
+    <li>목록 항목 하나</li>
+    <li>목록 항목 둘</li>
+    <li>
+      목록 항목 셋 (여러 줄인 경우에도 마커의 스타일이 문제없이 잘 동작하는지
+      확인하기 위한 긴 항목)
+    </li>
+    <li>목록 항목 넷</li>
+  </ol>
+  <h3>중첩된 순서 있는 목록</h3>
+  <ol>
+    <li>
+      순서 있는 목록 항목 하나
+      <ol>
+        <li>
+          중첩 목록 항목 (여러 줄인 경우에도 마커의 스타일이 문제없이 잘
+          동작하는지 확인하기 위한 긴 항목)
+          <ol>
+            <li>3단계 항목 하나</li>
+            <li>3단계 항목 둘</li>
+            <li>3단계 항목 셋</li>
+            <li>3단계 항목 넷</li>
+          </ol>
+        </li>
+        <li>목록 항목 둘</li>
+        <li>목록 항목 셋</li>
+        <li>목록 항목 넷</li>
+      </ol>
+    </li>
+    <li>목록 항목 둘</li>
+    <li>목록 항목 셋</li>
+    <li>목록 항목 넷</li>
+  </ol>
+  <h3>혼합 목록</h3>
+  <ul>
+    <li>
+      순서 없는 목록 항목 하나
+      <ol>
+        <li>
+          중첩된 순서 있는 목록 항목 (여러 줄인 경우에도 마커의 스타일이
+          문제없이 잘 동작하는지 확인하기 위한 긴 항목)
+          <ul>
+            <li>3단계 항목 하나</li>
+            <li>3단계 항목 둘</li>
+            <li>3단계 항목 셋</li>
+            <li>3단계 항목 넷</li>
+          </ul>
+        </li>
+        <li>목록 항목 둘</li>
+        <li>목록 항목 셋</li>
+        <li>목록 항목 넷</li>
+      </ol>
+    </li>
+    <li>목록 항목 둘</li>
+    <li>목록 항목 셋</li>
+    <li>목록 항목 넷</li>
+  </ul>
+  <h2>미리 서식 정의된 텍스트 요소 <code>&lt;pre&gt;</code></h2>
+  <pre><code>.context-alert {
+  position: absolute;
+  inset: auto 0 calc(100% + 0.5em) 0;
+  padding: 0.25em;
+  background: var(--color-primary);
+  color: var(--color-light);
+  font-weight: var(--font-bold);
+  text-align: center;
+  transition: opacity var(--transition-fade) 200ms,
+    transform var(--transition-bounce-fast) 200ms;
+}</code></pre>
+  <h2>폼 (Form)</h2>
+  <form>
+    <div>
+      <label for="input-email">&lt;input type="email"&gt;</label>
+      <input type="email" id="input-email" placeholder="E.G name@domain.com" />
+    </div>
+    <div>
+      <label for="input-number">&lt;input type="number"&gt;</label>
+      <input type="number" id="input-number" />
+    </div>
+    <div>
+      <label for="input-password">&lt;input type="password"&gt;</label>
+      <input type="password" id="input-password" />
+    </div>
+    <div>
+      <label for="input-search">&lt;input type="search"&gt;</label>
+      <input type="search" id="input-search" />
+    </div>
+    <div>
+      <label for="input-tel">&lt;input type="tel"&gt;</label>
+      <input type="tel" id="input-tel" />
+    </div>
+    <div>
+      <label for="input-text">&lt;input type="text"&gt;</label>
+      <input type="text" id="input-text" />
+    </div>
+    <div>
+      <label for="input-url">&lt;input type="url"&gt;</label>
+      <input type="url" id="input-url" placeholder="https://example.com" />
+    </div>
+    <div>
+      <label for="input-color">&lt;input type="color"&gt;</label>
+      <input type="color" id="input-color" value="#ff00ff" />
+    </div>
+    <div>
+      <label for="input-date">&lt;input type="date"&gt;</label>
+      <input type="date" id="input-date" />
+    </div>
+    <div>
+      <label for="input-date-time-local"
+        >&lt;input type="datetime-local"&gt;</label
+      >
+      <input type="datetime-local" id="input-date-time-local" />
+    </div>
+    <div>
+      <label for="input-month">&lt;input type="month"&gt;</label>
+      <input type="month" id="input-month" />
+    </div>
+    <div>
+      <label for="input-week">&lt;input type="week"&gt;</label>
+      <input type="week" id="input-week" />
+    </div>
+    <div>
+      <label for="input-time">&lt;input type="time"&gt;</label>
+      <input type="time" id="input-time" />
+    </div>
+    <div>
+      <label for="input-select">&lt;select&gt;</label>
+      <select id="input-select">
+        <option>선택지 1</option>
+        <option>선택지 2</option>
+        <option>선택지 3</option>
+        <option>선택지 4</option>
+        <option>선택지 5</option>
+      </select>
+    </div>
+    <div>
+      <label for="input-multi-select">&lt;select multiple&gt;</label>
+      <select multiple id="input-multi-select">
+        <option>선택지 1</option>
+        <option>선택지 2</option>
+        <option>선택지 3</option>
+        <option>선택지 4</option>
+        <option>선택지 5</option>
+      </select>
+    </div>
+    <div>
+      <label for="input-datalist">&lt;input list&gt;</label>
+      <input list="datalist-list-element" id="input-datalist" />
+      <datalist id="datalist-list-element">
+        <option>Option number 1</option>
+        <option>Option number 2</option>
+        <option>Option number 3</option>
+        <option>Option number 4</option>
+        <option>Option number 5</option>
+      </datalist>
+    </div>
+    <div>
+      <label for="input-textarea">&lt;textarea rows&gt;</label>
+      <textarea id="input-textarea" rows="3"></textarea>
+    </div>
+    <div>
+      <label for="input-textarea-no-rows">&lt;textarea&gt;</label>
+      <textarea id="input-textarea-no-rows"></textarea>
+    </div>
+    <div>
+      <label for="input-file">&lt;input type="file"&gt;</label>
+      <input type="file" id="input-file" />
+    </div>
+    <div>
+      <label for="input-disabled">&lt;input disabled&gt;</label>
+      <input type="text" id="input-disabled" disabled />
+    </div>
+    <div>
+      <label for="input-readonly">&lt;input readonly&gt;</label>
+      <input
+        type="text"
+        id="input-readonly"
+        readonly
+        value="Some readonly text"
+      />
+    </div>
+    <fieldset>
+      <legend>
+        &lt;input type="radio"&gt; 요소가 있는 &lt;legend&gt; 요소
+      </legend>
+      <label for="radio-1">
+        <input
+          type="radio"
+          name="input-radios"
+          id="radio-1"
+          value="option-1"
+          checked
+        />
+        <span
+          >라벨 텍스트를 &lt;span&gt;에 넣은 이유는 <code>:has()</code>를 사용해
+          라디오와 체크박스를 flexbox로 스타일링할 수 있기 때문입니다.</span
+        >
+      </label>
+      <label for="radio-2">
+        <input type="radio" name="input-radios" id="radio-2" value="option-2" />
+        <span>두 번째 옵션을 선택하면 첫 번째 옵션이 해제됩니다.</span>
+      </label>
+      <label for="radio-3">
+        <input
+          type="radio"
+          name="input-radios"
+          id="radio-3"
+          value="option3"
+          disabled
+        />
+        <span>이 옵션은 비활성화되어 선택할 수 없습니다.</span>
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>
+        &lt;input type="checkbox"&gt; 요소가 있는 &lt;legend&gt; 요소
+      </legend>
+      <label for="input-checkbox">
+        <input type="checkbox" id="input-checkbox" />
+        <span>체크박스 1번</span>
+      </label>
+      <label for="input-checkbox-1">
+        <input type="checkbox" id="input-checkbox-1" />
+        <span
+          >체크박스 2번은 CSS가 잘 적용되는지 확인하기 위해 길게
+          작성되었습니다.</span
+        >
+      </label>
+      <label for="input-checkbox-2">
+        <input type="checkbox" id="input-checkbox-2" disabled />
+        <span>체크박스 3번은 비활성화되어 선택할 수 없습니다.</span>
+      </label>
+    </fieldset>
+  </form>
+  <p>
+    기본 버튼은 별도로 스타일링하지 않고, 보통 <code>.button</code> 클래스를
+    가진 컴포넌트로 따로 다루기 때문에 여기 없습니다.
+  </p>
+  <h2>
+    미디어 요소들;
+    <code>&lt;img&gt;, &lt;figure&gt;, &lt;picture&gt;, &lt;video&gt;</code> 등
+  </h2>
+  <p>
+    반드시 <code>alt</code> 특성이 있어야하고, 작성되어야 합니다. 적어도 아래
+    예시처럼 빈 값 ("")이라도 있어야 하고, 순수하게 장식적인 목적인 경우에만 빈
+    값이 허용됩니다. 그 외 모든 경우에는 반드시 <code>alt</code> 특성을 제대로
+    작성해야합니다.
+  </p>
+  <img
+    src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8fHx8fHx8MTY4MjA3NzQ4Mg&ixlib=rb-4.0.3&q=80&w=1080"
+    alt=""
+  />
+  <h3>
+    <code>&lt;figure&gt;</code>, <code>&lt;img&gt;</code>,
+    <code>&lt;figcaption&gt;</code>
+  </h3>
+  <figure>
+    <img
+      src="https://images.unsplash.com/photo-1696251143046-2d32fb985b59?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=4470&q=80"
+      alt="초저녁 어스름의 도쿄 거리. 철제 다리 아래에서 촬영된 장면으로, 불이 켜진 가게가 주변을 밝히고 있습니다."
+    />
+    <figcaption>
+      일본 도쿄, 초저녁의 아름다운 풍경. By
+      <a href="https://unsplash.com/@ayumikubo">아유미 쿠보 (Ayumi Kubo)</a>
+    </figcaption>
+  </figure>
+  <h3><code>&lt;picture&gt;</code></h3>
+  <picture>
+    <source
+      srcset="
+        https://images.unsplash.com/photo-1692946573219-2257a4a29cad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1500&h=1500&q=80
+      "
+      media="(min-width: 1500px)"
+    />
+    <source
+      srcset="
+        https://images.unsplash.com/photo-1692946573219-2257a4a29cad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80
+      "
+      media="(orientation: portrait)"
+    />
+    <img
+      src="https://images.unsplash.com/photo-1692946573219-2257a4a29cad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80"
+      alt="위에서 내려다본 매우 푸른 잎들"
+    />
+  </picture>
+  <h3><code>&lt;video&gt;</code></h3>
+  <video controls src="https://assets.codepen.io/174183/flower.mp4"></video>
+  <h3>이미지로서 대체 텍스트가 작성된 <code>&lt;svg&gt;</code></h3>
+  <svg
+    role="img"
+    aria-label="중앙에서부터 시계방향으로 감아 나가는 흑백의 나선형 패턴"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 331.27 316.68"
+    width="500"
+    height="500"
+  >
+    <path
+      fill="#000"
+      d="M182.4,339.4a152.15,152.15,0,0,1-53.8-9.9A155.78,155.78,0,0,1,28.7,188.4,159.57,159.57,0,0,1,72.4,73.9,165,165,0,0,1,251,33.7a169,169,0,0,1,94,89,173,173,0,0,1,14.9,65.4l-10,.3A160.63,160.63,0,0,0,299.8,75.9a158.8,158.8,0,0,0-52.3-32.8,156.72,156.72,0,0,0-60.2-10.2A153.62,153.62,0,0,0,79.8,81a153,153,0,0,0-31.3,49.9,150.15,150.15,0,0,0-9.7,57.4,147.9,147.9,0,0,0,12.9,56.1,145.82,145.82,0,0,0,33,46.2,144,144,0,0,0,47.6,29.7,141.53,141.53,0,0,0,108-3.2,139.62,139.62,0,0,0,43.9-31.4,138.19,138.19,0,0,0,28.2-45.2,135.22,135.22,0,0,0,8.6-51.9v-.3a133.79,133.79,0,0,0-11.8-50.4,130.65,130.65,0,0,0-72.8-68.1A127,127,0,0,0,139.5,73a124.84,124.84,0,0,0-39.2,28.3,122.5,122.5,0,0,0-25,40.5,119,119,0,0,0,3.2,91.3A117.52,117.52,0,0,0,105.2,270a116.09,116.09,0,0,0,38.2,23.5,112.41,112.41,0,0,0,85.8-3.2,109.78,109.78,0,0,0,34.5-25.1,108.34,108.34,0,0,0,21.9-35.8,104.88,104.88,0,0,0,6.4-40.8v-.2a102.95,102.95,0,0,0-33.2-71.5A98.37,98.37,0,0,0,150.6,99.8a96.58,96.58,0,0,0-29.8,22A94.57,94.57,0,0,0,102,152.9a90.45,90.45,0,0,0,3.1,69.1,88.84,88.84,0,0,0,20.4,27.5,86.82,86.82,0,0,0,28.7,17.2,83.27,83.27,0,0,0,63.6-3.2,78.84,78.84,0,0,0,25.1-18.8,79.77,79.77,0,0,0,15.7-26.4,76.75,76.75,0,0,0,4.2-29.7v-.2a75.91,75.91,0,0,0-7.3-28.2,74.17,74.17,0,0,0-17.2-22.8,72,72,0,0,0-24-14.1,68.73,68.73,0,0,0-52.5,3.2,65.22,65.22,0,0,0-20.4,15.7,63.75,63.75,0,0,0-12.5,21.7,61.63,61.63,0,0,0-3.1,24.1,59.53,59.53,0,0,0,6.2,22.8,57.9,57.9,0,0,0,14.1,18.1,57.22,57.22,0,0,0,19.3,11,55.31,55.31,0,0,0,21.4,2.6,52,52,0,0,0,35.8-18.1,48.88,48.88,0,0,0,11.5-35.6v-.3a47.14,47.14,0,0,0-5-17,44.33,44.33,0,0,0-10.9-13.4,42.4,42.4,0,0,0-14.6-7.9,40,40,0,0,0-15.8-1.5,37.19,37.19,0,0,0-14.5,4.5,35.59,35.59,0,0,0-11.1,9.3,34.65,34.65,0,0,0-6.3,12.2,33.45,33.45,0,0,0-1,13,30,30,0,0,0,3.9,11.7,30.94,30.94,0,0,0,7.7,8.8,28,28,0,0,0,9.8,4.8,25.44,25.44,0,0,0,10.3.5,25,25,0,0,0,8.9-3.2,23.63,23.63,0,0,0,6.5-6.1,21.32,21.32,0,0,0,3.3-7.4,18.94,18.94,0,0,0,0-7.5l-.1-.3a15.54,15.54,0,0,0-6.9-10,12.22,12.22,0,0,0-4.9-1.8,11.47,11.47,0,0,0-4.8.4,7.35,7.35,0,0,0-3.2,1.8,10,10,0,0,0-2,2.6,4.41,4.41,0,0,0-.5,1.9h0l.5-1.7,4.3.8a4.51,4.51,0,0,1,1.1.3l2.7-.5.5,2.8a5.39,5.39,0,0,1,.7,1.3l-.2.9,1.2,4.6-.7.2.3,1.7-2.6-.5a12,12,0,0,1-1.1,1.2,8.24,8.24,0,0,1-5.8,1.8,10.78,10.78,0,0,1-4.9-1.5,11.85,11.85,0,0,1-4.3-4.6l-.1-.1a14.34,14.34,0,0,1-1.5-5.7,15.94,15.94,0,0,1,1.4-7,19.79,19.79,0,0,1,4.4-6A18.07,18.07,0,0,1,186,168a21.66,21.66,0,0,1,17.6,2.5,26.67,26.67,0,0,1,7.3,6.9,25.6,25.6,0,0,1,4.2,9.9l.1.6a28.53,28.53,0,0,1-.2,10.9,30.21,30.21,0,0,1-4.9,11.2A32.8,32.8,0,0,1,188,223.4a35.68,35.68,0,0,1-14.2-.7,39.22,39.22,0,0,1-13.5-6.5A39.76,39.76,0,0,1,144.9,189a43.47,43.47,0,0,1,1.3-16.9,46.53,46.53,0,0,1,8.1-15.8,47.29,47.29,0,0,1,32.3-17.4,50.39,50.39,0,0,1,19.7,1.9,53.84,53.84,0,0,1,18.1,9.7A55,55,0,0,1,237.8,167a56.72,56.72,0,0,1,6.2,21v.3a57.39,57.39,0,0,1-2.5,22.2,58.55,58.55,0,0,1-11.3,20.4,61.69,61.69,0,0,1-18.8,14.9,63.21,63.21,0,0,1-23.8,6.7,63.9,63.9,0,0,1-25.3-3.1,67.49,67.49,0,0,1-22.7-12.9,68.23,68.23,0,0,1-16.5-21.2,69.25,69.25,0,0,1-7.2-26.6,71.61,71.61,0,0,1,3.6-28,74.68,74.68,0,0,1,38.1-43.1,78.1,78.1,0,0,1,60.1-3.6,81.92,81.92,0,0,1,47,41.9A84.73,84.73,0,0,1,273,188v.3a86.3,86.3,0,0,1-4.8,33.4,89.32,89.32,0,0,1-46,50.9,92.64,92.64,0,0,1-34.9,8.8,95.3,95.3,0,0,1-36.3-5.3,96.56,96.56,0,0,1-54.8-49.8,99.29,99.29,0,0,1-9.4-37.7,101.84,101.84,0,0,1,26.7-73.5,105.45,105.45,0,0,1,33-24.3,108.28,108.28,0,0,1,40.5-10,110.73,110.73,0,0,1,41.9,6.4,111.16,111.16,0,0,1,62.7,57.6A114.76,114.76,0,0,1,302.1,188v.2a116,116,0,0,1-31,83.7,120,120,0,0,1-83.7,38.4,123.5,123.5,0,0,1-47.4-7.6,125.51,125.51,0,0,1-41.5-25.5,127.2,127.2,0,0,1-40.6-88.8,130.7,130.7,0,0,1,35.2-94,134.21,134.21,0,0,1,94-42.7,138.85,138.85,0,0,1,53,8.6,140.3,140.3,0,0,1,46.2,28.6,141.86,141.86,0,0,1,44.8,99v.3a145.36,145.36,0,0,1-39.4,104.2,148.88,148.88,0,0,1-104.2,46.9C185.6,339.4,184,339.4,182.4,339.4Z"
+      transform="translate(-28.63 -22.72)"
+    />
+  </svg>
+  <h2>제목들 <code>&lt;h*&gt;</code></h2>
+  <p>
+    일반적으로 제목(h1~h4)까지만 스타일링합니다. h5, h6까지 사용하기보다는
+    내용을 더 단순하게 구성하는 것을 추천합니다. 그래도 여기서는 모두
+    살펴보겠습니다.
+  </p>
+  <h1>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h1>
+  <h2>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h2>
+  <h3>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h3>
+  <h4>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h4>
+  <h5>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h5>
+  <h6>모든 인류 구성원의 천부의 존엄성과 동등하고 양도할 수 없는 권리를</h6>
+</article>
+
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/base.css" />
+     
+    <link rel="stylesheet" href="/css/pages/grid/style.css" />
+     
+    <title>grid</title>
+  </head>
+  <body>
+    
+<div class="wrapper region flow">
+  <h1>grid</h1>
+  <p>
+    <code>grid</code> 클래스는 다음과 같이 동작합니다.
+  </p>
+  <ol>
+    <li>
+      클래스가 적용된 요소의 자녀요소들이 가로로 같은 크기를 갖고서 같은
+      간격으로 나란히 배치된다는 점은 switcher 클래스와 같습니다.
+    </li>
+    <li>
+      첫번째 차이점은 모든 자녀요소들이 수평 혹은 수직으로 정렬되던 switcher와
+      달리, grid은 일부 자녀요소들은 다음 줄로 넘어가 정렬될 수 있다는
+      점입니다.
+    </li>
+    <li>
+      잠시 일반적인 flexbox의 flex-wrap 속성이 적용된 경우와의 차이점을
+      살펴보자면, flexbox의 경우 각 줄마다 해당 줄에 있는 자녀요소들끼리 공간을
+      나누기에 각 줄의 자녀요소들 간에 같은 너비가 보장되지 않지만,
+      grid은 모든 자녀요소들이 같은 너비를 갖는다는 점입니다.
+    </li>
+    <li>
+      두번째 차이점은 switcher는 switcher가 적용된 요소의 컨텐츠너비를 기준해서
+      수직, 수평정렬을 오가지만, grid는 grid가 적용된 요소의
+      자녀요소에 지정된 최소보더너비를 기준해서 한 줄에 들어갈 수 있는 요소의
+      갯수를 정한다는 점입니다.
+    </li>
+  </ol>
+  <p>
+    현재 grid가 적용된 요소에는 배경색이, grid의 자녀요소에는
+    직선테두리가 둘러져있습니다.
+  </p>
+  <h2>변수 및 특성 목록</h2>
+  <table>
+    <tbody>
+      <tr>
+        <th></th>
+        <th>타입</th>
+        <th>설명</th>
+      </tr>
+      <tr>
+        <th>--grid-min-item-size</th>
+        <td>css 변수</td>
+        <td>자녀요소의 최소보더너비</td>
+      </tr>
+      <tr>
+        <th>--space-s-l</th>
+        <td>css 변수</td>
+        <td>간격</td>
+      </tr>
+      <tr>
+        <th>--grid-placement</th>
+        <td>css 변수</td>
+        <td>
+          <code>auto-fit</code>: 한 줄만 있을 때, 남는 공간을 자녀너비를 키워
+          채움 <br />
+          <code>auto-fill</code>: 한 줄만 있을 때, 남는 공간이 있어도 자녀너비를
+          키우지 않음 <br />
+          <a
+            href="https://css-tricks.com/auto-sizing-columns-css-grid-auto-fill-vs-auto-fit/"
+            >auto-fill vs auto-fit</a
+          >
+          참조
+        </td>
+      </tr>
+      <tr>
+        <th>data-equal-row</th>
+        <td>html 특성</td>
+        <td>모든 행의 높이를 균일하게 함</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="grid">
+    <div class="card">
+      <div class="card__img">
+        <img
+          src="https://images.unsplash.com/photo-1765696300043-142687b6b4a7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="푸른 하늘을 배경으로 유리창이 있는 현대식 건물"
+        />
+      </div>
+      <div class="card__txt flow">
+        <div class="card__title">
+          구조에서 1405만 장바구니에서, 있다 것 97밀리그램 반문한 같다
+        </div>
+        <div class="card__description">
+          8,280,000원 그러나 설치되다 이미 재산도 막을, 만큼 분명하거나 오다.
+          격차가 더욱 넘어온 영향을 얽히다. 의학이 결정한 96퍼센트, 조사한다
+          돌아오다. 매주 하다 타진하고 전액이라도 평론가다, 및 비롯으로 나가고
+          9명 있다. 말하고 같다 연구실만 쓸모의 방법이기 찾다. "나서며 우려한
+          그대로 미니를 대형이고 없다 같는 추천한 특히, 사생활이 전환하다"
+          전국이면 씨 시설도 쓰는 흘러들 찾아보다.
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card__img">
+        <img
+          src="https://images.unsplash.com/photo-1765212714774-9cec2e42e383?q=80&w=2040&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="하얀 질감의 건물이 노을의 잔잔한 바다를 내려다보고 있습니다"
+        />
+      </div>
+      <div class="card__txt flow">
+        <div class="card__title">
+          공모전을 무기다 직원으로 신은 훨씬 협조의 비디오는 나다
+        </div>
+        <div class="card__description">
+          관급은 28대 목표는 통곡을 결론을 참는다. 차이의 있은 한 실구입에게
+          파일을 자원의 설립을 지난다. 고객의 자리는 사이는 공익을 난다 경쟁력이
+          가다. 무리할 쥔 무어도 대학생이 뿐 것 주다. 기권의 대상이 말을
+          시장으로 의원이 수, 이것이 경쟁으로 1명 있다. 위법이는 하여야 사정을
+          11달 대통령과 경악한다. 복식조도 혁명은, 밑바닥이, 요원이요 있는다.
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card__img">
+        <img
+          src="https://images.unsplash.com/photo-1765405016791-21b511d8c30a?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="곡선형 발코니와 그림자가 있는 주황색 건물"
+        />
+      </div>
+      <div class="card__txt flow">
+        <div class="card__title">
+          믿고 주식의 아니는 의석수의 통합하라 있고 당은 만들다
+        </div>
+        <div class="card__description">
+          "띠던 비난하여 어떤 무척 수 마찰을 것 맞다" 제한뿐 살상으로 구성일
+          현안대로, 구조를 지원하다, 협연하다. 결론이 플라스틱에 혀든지 엉뚱하다
+          발간한다. 그것은 절차로 본 때다 출생이 지시는 만나고 그러나, 총사퇴의
+          늘어놓다. "지적할 전시관으로 국영으로, 목사의 대통령은 학년도다, 을을
+          없은 처하다" 등 봉의 개최한 주다 한다. 공무원의 기념은 연결은 회사를
+          5명, 승리에게 한 도시다 올 오다.
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card__img">
+        <img
+          src="https://images.unsplash.com/photo-1765213192195-a1d9fc224b68?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="창백한 하늘을 배경으로 한 현대식 콘크리트 건물"
+        />
+      </div>
+      <div class="card__txt flow">
+        <div class="card__title">
+          대부분은 십이월으로 이것은 무엇으로 시험의 조사의 사회로 맞다
+        </div>
+        <div class="card__description">
+          그 열다 인구에 전체의 비대의 아니다. 추가하자 후와 계획의 모은 머리가
+          제조의 부실하다. 골만 말도, 없은 누르다 단계를 문서처럼 올라온다.
+          "지속적과 회장과 기로 없지 군정청을 버리다" 그를 이날은 상속인에서
+          가는 방법을 충분하다 한 주민으로 등 모르듯이 밝히다.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>
